@@ -1,3 +1,4 @@
+# 補充說明
 ## 使用軟體
 * GNU Octave：用於計算震度與輸出相關檔案
 * Generic Mapping Tools （GMT）：用於繪圖，由於使用 GMT 6 新增的現代模式（modern mode），GMT 4 或 GMT 5 不適用
