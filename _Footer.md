@@ -1,1 +1,0 @@
-[^c]:定義請見[地震震度分級表](https://www.cwb.gov.tw/Data/service/notice/download/notice_20191210113759.pdf)》
