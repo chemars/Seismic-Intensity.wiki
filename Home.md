@@ -14,3 +14,7 @@
 * 最大地動加速度：實測加速度三分量紀錄進行 10 Hz 低通濾波後，經三向量合成所得出，此數值可對照出中央氣象局地震震度
 * 最大地動速度：實測加速度三分量紀錄積分至速度並進行 0.075 Hz 低切濾波後，經三向量合成所得出，此數值可對照出中央氣象局地震震度
 * 最大合成地動加速度（未濾波）：實測加速度三分量紀錄經三向量合成所得出，未經濾波，中央氣象局地震報告的地震參數有此數值
+
+## 授權條款
+### 地震測站資料
+[感測資料-中央氣象局地震監測站](https://ci.taiwan.gov.tw/dsp/environmental_eq_cwb.aspx)、[感測資料-國家地震工程研究中心地震監測站](https://ci.taiwan.gov.tw/dsp/environmental_eq_ncree.aspx)的授權方式為[政府資料開放授權條款第 1 版](https://data.gov.tw/license)，此條款與[創用CC授權 姓名標示 4.0 國際版本](https://creativecommons.org/licenses/by/4.0/deed.zh_TW)相容。
