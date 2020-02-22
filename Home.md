@@ -21,3 +21,6 @@
 ## 授權條款
 ### 地震測站資料
 [感測資料-中央氣象局地震監測站](https://ci.taiwan.gov.tw/dsp/environmental_eq_cwb.aspx)、[感測資料-國家地震工程研究中心地震監測站](https://ci.taiwan.gov.tw/dsp/environmental_eq_ncree.aspx)的授權方式為[政府資料開放授權條款第 1 版](https://data.gov.tw/license)，此條款與[創用CC授權 姓名標示 4.0 國際版本](https://creativecommons.org/licenses/by/4.0/deed.zh_TW)相容。
+
+## 其他
+`auto.m`將自動下載民生公共物聯網資料服務平台最新一筆的中央氣象局資料，並執行`intensity.m`及`information.m`，產生`intensity.csv`及`information.csv`。
