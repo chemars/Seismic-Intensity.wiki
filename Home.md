@@ -4,7 +4,7 @@
 * Generic Mapping Tools （GMT）：用於繪圖，由於使用 GMT 6 新增的現代模式（modern mode），GMT 4、GMT 5 不適用
 
 ## 資料來源
-民生公共物聯網資料服務平台僅有顯著有感地震的資料，沒有小區域有感地震的資料，另外震度 1 級以上的測站才會有資料，2017 年至 2019 年是使用舊制震度判斷，2020 年後已改用新制震度判斷。（顯著有感地震、小區域有感地震為中央氣象局的[分類](https://www.cwb.gov.tw/Data/service/notice/download/notice_20191210113759.pdf)）
+民生公共物聯網資料服務平台僅有顯著有感地震的資料，沒有小區域有感地震的資料，另外震度 1 級以上的測站才會有資料，2017 年至 2019 年是使用舊制震度判斷，2020 年後已改用新制震度判斷。
 
 ## 格式
 ### `intensity.csv`
@@ -23,4 +23,6 @@
 [感測資料-中央氣象局地震監測站](https://ci.taiwan.gov.tw/dsp/environmental_eq_cwb.aspx)、[感測資料-國家地震工程研究中心地震監測站](https://ci.taiwan.gov.tw/dsp/environmental_eq_ncree.aspx)的授權方式為[政府資料開放授權條款第 1 版](https://data.gov.tw/license)。
 
 ## 其他
-* `tool_auto.m`將自動下載民生公共物聯網資料服務平台最新一筆的中央氣象局資料，並執行`intensity.m`及`information.m`，產生`intensity.csv`及`information.csv`。
+* `tool_auto.m`：下載民生公共物聯網資料服務平台最新一筆的中央氣象局資料，並執行`intensity.m`及`information.m`，產生`intensity.csv`及`information.csv`。
+* `tool_cwb_web.m`：下載中央氣象局地震報告最新一筆的的地震參數檔案，若無地震參數檔案則會下載地震報告文字檔。
+* `tool_cwb_parameters.m`：轉換中央氣象局地震報告的地震參數檔案（txt）格式，以方便比較。
