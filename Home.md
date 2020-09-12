@@ -25,4 +25,4 @@
 ## 其他
 * `tool_auto.m`：下載民生公共物聯網資料服務平台最新一筆的中央氣象局資料，並執行`intensity.m`及`information.m`，產生`intensity.csv`及`information.csv`
 * `tool_cwb_web.m`：下載中央氣象局最新一筆地震報告的地震參數檔案，若無地震參數檔案則會下載地震報告文字檔
-* `tool_cwb_parameters.m`：轉換中央氣象局地震報告的地震參數檔案（txt）格式，以方便比較
+* `tool_cwb_parameters.m`：轉換中央氣象局地震報告的地震參數檔案（txt）格式，方便與計算結果比較
