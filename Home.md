@@ -8,7 +8,7 @@
 
 ## 格式
 ### `intensity.csv`
-* 中央氣象局地震震度（舊制）：根據中央氣象局於 2000 年 8 月 1 日公告修訂的《[交通部中央氣象局地震震度分級表](https://www.cwb.gov.tw/Data/service/notice/download/notice_20141231104524.pdf)》與其作業實務來計算
+* 中央氣象局地震震度（舊制）：根據中央氣象局於 2000 年 8 月 1 日公告修訂的《[交通部中央氣象局地震震度分級表](https://web.archive.org/web/20191205100233/https://www.cwb.gov.tw/Data/service/notice/download/notice_20141231104524.pdf)》與其作業實務來計算
 * 最大地動加速度（舊制）：直接從實測加速度三分量紀錄中得出，未經濾波或三向量合成，此數值可對照出中央氣象局地震震度（舊制）
 * 中央氣象局地震震度：根據中央氣象局於 2020 年 1 月 1 日施行的《[地震震度分級表](https://www.cwb.gov.tw/Data/service/notice/download/notice_20191210113759.pdf)》與註釋來計算
 * 最大地動加速度：實測加速度三分量紀錄進行 10 Hz 低通濾波後，經三向量合成所得出，此數值可對照出中央氣象局地震震度
@@ -20,9 +20,9 @@
 
 ## 授權條款
 ### 地震測站資料
-[感測資料-中央氣象局地震監測站](https://ci.taiwan.gov.tw/dsp/environmental_eq_cwb.aspx)、[感測資料-國家地震工程研究中心地震監測站](https://ci.taiwan.gov.tw/dsp/environmental_eq_ncree.aspx)的授權方式為[政府資料開放授權條款第 1 版](https://data.gov.tw/license)。
+[感測資料-中央氣象局地震監測站](https://ci.taiwan.gov.tw/dsp/dataset_eq_cwb.aspx)、[感測資料-國家地震工程研究中心地震監測站](https://ci.taiwan.gov.tw/dsp/dataset_eq_ncree.aspx) （[歷史資料](https://history.colife.org.tw/#/)）的授權方式為[政府資料開放授權條款第 1 版](https://data.gov.tw/license)。
 
 ## 其他
-* `tool_auto.m`：下載民生公共物聯網資料服務平台最新一筆的中央氣象局資料，並執行`intensity.m`及`information.m`，產生`intensity.csv`及`information.csv`
+* `tool_auto.m`：下載民生公共物聯網資料服務平台最新一筆的中央氣象局資料，並執行`intensity.m`及`information.m`，產生`intensity.csv`及`information.csv`（網站改版待修復）
 * `tool_cwb_web.m`：下載中央氣象局最新一筆地震報告的地震參數檔案，若無地震參數檔案則會下載地震報告文字檔
 * `tool_cwb_parameters.m`：轉換中央氣象局地震報告的地震參數檔案（txt）格式，方便與計算結果比較
