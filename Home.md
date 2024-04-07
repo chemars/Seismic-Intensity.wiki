@@ -20,7 +20,7 @@
 
 ## 授權條款
 ### 地震測站資料
-[中央氣象署地震監測站](https://ci.taiwan.gov.tw/dsp/Views/dataset/detail.aspx?id=earthquake_1)、[感測資料-國家地震工程研究中心地震監測站](https://ci.taiwan.gov.tw/dsp/Views/dataset/detail.aspx?id=earthquake_6) （[歷史資料](https://history.colife.org.tw/#/)）的授權方式為[政府資料開放授權條款第 1 版](https://data.gov.tw/license)。
+[中央氣象署地震監測站](https://ci.taiwan.gov.tw/dsp/Views/dataset/detail.aspx?id=earthquake_1)、[國家地震工程研究中心地震監測站](https://ci.taiwan.gov.tw/dsp/Views/dataset/detail.aspx?id=earthquake_6) （[歷史資料](https://history.colife.org.tw/#/)）的授權方式為[政府資料開放授權條款第 1 版](https://data.gov.tw/license)。
 
 ## 其他
 以下為一些輔助功能，可能無法正常使用
